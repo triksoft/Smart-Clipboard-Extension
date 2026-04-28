@@ -17,16 +17,6 @@ Features
 How It Works
 The extension detects the current active tab’s domain and uses `chrome.storage.local` to store clipboard data. When opened, it displays clips associated with that domain. Users can also view and access clips from other saved websites through the dashboard.
 
-Project Structure
-
-smart-clipboard/
-│
-├── manifest.json
-├── popup.html
-├── popup.js
-├── styles.css
-└── icons/ (optional)
-
 Installation
 
 1. Open Chrome and navigate to:
